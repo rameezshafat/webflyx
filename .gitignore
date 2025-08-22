@@ -1,2 +1,4 @@
 # Ignore secure directory
 secure/
+#ignore advert-html 
+advert.html 
